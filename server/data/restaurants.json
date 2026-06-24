@@ -1,0 +1,1250 @@
+[
+  {
+    "id": 1,
+    "name": "Pizza Roma",
+    "rating": 4.5,
+    "cuisine": ["Pizza", "Italian"],
+    "deliveryTime": 25,
+    "priceForTwo": 600,
+    "location": "Connaught Place, New Delhi",
+    "address": "G-50, Outer Circle, Connaught Place, New Delhi - 110001",
+    "timings": "11:00 AM - 11:00 PM",
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80",
+    "isVegOnly": false,
+    "isOpenNow": true,
+    "outlets": [
+      { "id": 1, "location": "Connaught Place" },
+      { "id": 14, "location": "Saket" }
+    ],
+    "menu": {
+      "Starters": [
+        {
+          "name": "Truffle Garlic Breadsticks",
+          "description": "Artisanal dough brushed with house-infused white truffle oil, roasted garlic, and fresh rosemary.",
+          "price": 189,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1544982503-9f984c14501a?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Caprese Bruschetta",
+          "description": "Grilled sourdough rubbed with garlic confit, heirloom cherry tomatoes, fresh mozzarella pearls, and aged balsamic glaze.",
+          "price": 229,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1572656631137-7935297eff55?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Crispy Calamari Fritti",
+          "description": "Lightly dusted squid rings fried until crisp, served with zesty citrus aioli.",
+          "price": 299,
+          "isVeg": false,
+          "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Main Course": [
+        {
+          "name": "Classic Margherita Pizza",
+          "description": "Stone-baked Neapolitan pizza featuring San Marzano tomato sauce, fresh buffalo mozzarella, and sweet basil leaves.",
+          "price": 349,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Handmade Spaghetti Carbonara",
+          "description": "Fresh bronze-cut spaghetti tossed in a rich emulsion of egg yolks, Pecorino Romano cheese, and crispy cured guanciale.",
+          "price": 469,
+          "isVeg": false,
+          "image": "https://images.unsplash.com/photo-1612874742237-6526221588e3?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Pesto Genovese Gnocchi",
+          "description": "Pillowy potato gnocchi folded in a fresh basil and pine nut pesto, finished with shaved Parmigiano-Reggiano.",
+          "price": 399,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Quattro Formaggi Pizza",
+          "description": "Stone-baked crust loaded with gorgonzola, mozzarella, parmesan, and ricotta cheeses.",
+          "price": 449,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Desserts": [
+        {
+          "name": "Traditional Espresso Tiramisu",
+          "description": "House-baked ladyfingers soaked in dark roast espresso and dark rum, layered with whipped sweet mascarpone.",
+          "price": 249,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Warm Apple Crostata",
+          "description": "Rustic Italian apple tart topped with cinnamon sugar and served with vanilla gelato.",
+          "price": 199,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Beverages": [
+        {
+          "name": "Sicilian Blood Orange Soda",
+          "description": "Sparkling mineral water blended with organic blood orange juice extract.",
+          "price": 119,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "San Pellegrino Limonata",
+          "description": "Refreshing sparkling lemon beverage imported from Italy.",
+          "price": 129,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=400&q=80"
+        }
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "name": "Burger Craft",
+    "rating": 4.2,
+    "cuisine": ["Burgers", "Fast Food"],
+    "deliveryTime": 20,
+    "priceForTwo": 450,
+    "location": "Khan Market, New Delhi",
+    "address": "Shop 12, Main Front, Khan Market, New Delhi - 110003",
+    "timings": "10:00 AM - 10:30 PM",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80",
+    "isVegOnly": false,
+    "isOpenNow": true,
+    "outlets": [
+      { "id": 2, "location": "Khan Market" },
+      { "id": 15, "location": "Rajouri Garden" }
+    ],
+    "menu": {
+      "Starters": [
+        {
+          "name": "Cheddar & Jalapeno Loaded Fries",
+          "description": "Thick-cut skin-on fries topped with hot liquid cheddar cheese, pickled jalapenos, and spring onions.",
+          "price": 199,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Crispy Panko Onion Rings",
+          "description": "Hand-cut sweet onions double-dredged in seasoned panko crumbs, served with smoky chipotle aioli.",
+          "price": 159,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1639024471283-2bc7b3c6a267?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "BBQ Glazed Chicken Wings",
+          "description": "6 pieces of crisp chicken wings tossed in rich honey BBQ sauce and sprinkled with sesame seeds.",
+          "price": 249,
+          "isVeg": false,
+          "image": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Main Course": [
+        {
+          "name": "The Double Smash Burger",
+          "description": "Two smashed Angus beef patties, double American cheese, caramelized onions, dill pickles, and house craft sauce on a toasted brioche bun.",
+          "price": 349,
+          "isVeg": false,
+          "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Smoked BBQ Pulled Chicken Burger",
+          "description": "Slow-cooked shredded chicken breast tossed in dark hickory BBQ sauce, topped with crunchy southern coleslaw.",
+          "price": 289,
+          "isVeg": false,
+          "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Hickory Woodcut Mushroom Burger",
+          "description": "Grilled Portobello mushroom cap, melted Swiss cheese, fresh arugula, and truffle mayonnaise.",
+          "price": 279,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1525059696034-4967a8e1dca2?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Fiery Crispy Chicken Burger",
+          "description": "Spicy batter-fried chicken thigh, pepper jack cheese, red hot sauce, and garlic mayo.",
+          "price": 269,
+          "isVeg": false,
+          "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Desserts": [
+        {
+          "name": "Skillet Cookie with Fudge",
+          "description": "Soft-baked chocolate chip cookie served warm in a mini skillet, topped with vanilla bean ice cream and hot fudge.",
+          "price": 219,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Classic New York Cheesecake",
+          "description": "Rich cream cheese cake on a graham cracker crust, topped with fresh strawberry puree.",
+          "price": 229,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1586985289688-ca9cf4993cc0?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Beverages": [
+        {
+          "name": "Salted Caramel Pretzel Shake",
+          "description": "Creamy vanilla ice cream blended with home-cooked salted caramel sauce and crushed pretzels.",
+          "price": 149,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Classic Vanilla Bean Shake",
+          "description": "Creamy vanilla shake blended with real vanilla pods and cold whole milk.",
+          "price": 129,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=400&q=80"
+        }
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "name": "The Green Kitchen",
+    "rating": 4.6,
+    "cuisine": ["Healthy", "Vegetarian"],
+    "deliveryTime": 35,
+    "priceForTwo": 500,
+    "location": "Saket, New Delhi",
+    "address": "Plot 4, Community Centre, Saket, New Delhi - 110017",
+    "timings": "11:00 AM - 11:00 PM",
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80",
+    "isVegOnly": true,
+    "isOpenNow": true,
+    "menu": {
+      "Starters": [
+        {
+          "name": "Avocado Sourdough Toast",
+          "description": "Toasted organic sourdough topped with crushed Hass avocado, radish slices, pumpkin seeds, and a squeeze of fresh lemon.",
+          "price": 249,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Edamame Hummus with Pita",
+          "description": "Creamy blend of organic edamame, tahini, garlic, and cold-pressed olive oil, served with warm whole wheat pita chips.",
+          "price": 219,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Crispy Tofu Satay",
+          "description": "Grilled organic tofu skewers served with a warm, spicy peanut dipping sauce.",
+          "price": 199,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Main Course": [
+        {
+          "name": "Keto Superfood Buddha Bowl",
+          "description": "Quinoa, raw baby spinach, steamed broccoli, edamame, cucumber ribbon, fresh avocado, and organic tofu cubes dressed in creamy sesame tahini.",
+          "price": 349,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Zucchini Noodles with Pesto",
+          "description": "Freshly spiralized zucchini zoodles tossed with basil-pine nut pesto, roasted cherry tomatoes, and vegan cashew parmesan.",
+          "price": 299,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Organic Lentil Shepherd's Pie",
+          "description": "Brown lentils and root vegetables slow-cooked in rich herb gravy, topped with fluffy mashed sweet potato.",
+          "price": 329,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Warm Roasted Pumpkin Salad",
+          "description": "Tender pumpkin chunks, fresh spinach, toasted walnuts, feta cheese, and warm honey mustard vinaigrette.",
+          "price": 279,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Desserts": [
+        {
+          "name": "Vegan Chia Seed Pudding",
+          "description": "Chia seeds soaked in organic coconut milk and pure vanilla extract, layered with wild berry compote and almond flakes.",
+          "price": 189,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1501443762994-82bd5dace89a?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Avocado Chocolate Mousse",
+          "description": "Silky dark cocoa mousse sweetened with dates and maple, using ripe avocado for rich creaminess.",
+          "price": 199,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Beverages": [
+        {
+          "name": "Kale & Pineapple Green Juice",
+          "description": "Cold-pressed juice made with fresh kale, baby spinach, cucumber, green apples, and sweet tropical pineapple.",
+          "price": 159,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Hibiscus Herbal Mocktail",
+          "description": "Chilled hibiscus flower tea, fresh lime juice, sparkling water, and organic mint leaves.",
+          "price": 129,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=400&q=80"
+        }
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "name": "Dragon Wok",
+    "rating": 4.1,
+    "cuisine": ["Chinese", "Asian"],
+    "deliveryTime": 30,
+    "priceForTwo": 550,
+    "location": "Vasant Kunj, New Delhi",
+    "address": "Third Floor, DLF Promenade, Vasant Kunj, New Delhi - 110070",
+    "timings": "12:00 PM - 11:30 PM",
+    "image": "https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=800&q=80",
+    "isVegOnly": false,
+    "isOpenNow": true,
+    "menu": {
+      "Starters": [
+        {
+          "name": "Sichuan Chili Wontons",
+          "description": "6 pieces of steamed house-made chicken wontons bathed in a spicy, aromatic red chili oil and black vinegar emulsion.",
+          "price": 269,
+          "isVeg": false,
+          "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Crispy Lotus Stem Honey Chili",
+          "description": "Thin sliced crispy lotus stem tossed in a sweet and spicy honey chili glaze with toasted sesame seeds.",
+          "price": 249,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Vegetarian Crystal Dim Sums",
+          "description": "4 pieces of steamed transparent skin dumplings filled with finely chopped water chestnut and mushrooms.",
+          "price": 229,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Main Course": [
+        {
+          "name": "Kung Pao Tofu & Cashews",
+          "description": "Wok-tossed organic tofu cubes, sweet bell peppers, red chilies, and roasted cashews in a rich savory garlic soy glaze.",
+          "price": 319,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+          "name": "Hunan Chili Chicken",
+          "description": "Succulent chunks of boneless chicken stir-fried with Hunan red peppers, green beans, ginger, and spicy garlic paste.",
+          "price": 389,
+          "isVeg": false,
+          "image": "https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+          "name": "Wok Fried Sichuan Noodles",
+          "description": "Thin egg noodles tossed with shredded peppers, cabbage, scallions, and fiery Sichuan peppercorn sauce.",
+          "price": 279,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1603133872878-6966b46880a0?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Mapo Tofu (Claypot Style)",
+          "description": "Sichuan style silken tofu cooked in red chili bean paste, ginger, garlic, and Sichuan peppercorns.",
+          "price": 299,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Desserts": [
+        {
+          "name": "Darsaan with Vanilla Ice Cream",
+          "description": "Crispy fried honey-glazed flat noodles topped with sesame seeds, served with a scoop of vanilla bean ice cream.",
+          "price": 179,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1501443762994-82bd5dace89a?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Sticky Rice with Sweet Mango",
+          "description": "Traditional warm sticky glutinous rice topped with sweetened coconut milk and fresh sweet mango slices.",
+          "price": 199,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1501443762994-82bd5dace89a?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Beverages": [
+        {
+          "name": "Taiwanese Taro Bubble Milk Tea",
+          "description": "Chilled sweetened taro root milk tea served with chewy brown sugar tapioca pearls.",
+          "price": 169,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Organic Jasmine Green Tea",
+          "description": "Delicately scented Chinese green tea leaves, served piping hot.",
+          "price": 99,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=400&q=80"
+        }
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "name": "Sweet Retreat",
+    "rating": 4.7,
+    "cuisine": ["Desserts", "Bakery"],
+    "deliveryTime": 15,
+    "priceForTwo": 350,
+    "location": "Greater Kailash, New Delhi",
+    "address": "M-Block Market, GK 1, New Delhi - 110048",
+    "timings": "09:00 AM - 11:59 PM",
+    "image": "https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=800&q=80",
+    "isVegOnly": true,
+    "isOpenNow": true,
+    "menu": {
+      "Starters": [
+        {
+          "name": "Assorted French Macarons",
+          "description": "4 pieces of delicate meringue sandwich cookies filled with rich chocolate ganache, pistachio cream, raspberry jam, and salted caramel.",
+          "price": 219,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1569864358642-9d1684040f43?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Warm Almond Croissant Bites",
+          "description": "Miniature sweet puffed pastries filled with almond paste and topped with toasted almond flakes.",
+          "price": 189,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Main Course": [
+        {
+          "name": "Ultimate Belgian Waffle Tower",
+          "description": "Double-stacked crisp waffles topped with dark chocolate sauce, fresh organic strawberries, wild blueberries, and real maple syrup.",
+          "price": 299,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1562376502-6f769499c886?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Warm Double-Fudge Brownie",
+          "description": "Rich fudgy chocolate brownie loaded with Belgian dark chocolate chips, served hot with vanilla bean ice cream.",
+          "price": 179,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Cinnamon Scones with Clotted Cream",
+          "description": "Two freshly baked English spiced scones served with home-churned clotted cream and strawberry preserve.",
+          "price": 199,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1586985289688-ca9cf4993cc0?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Desserts": [
+        {
+          "name": "Signature Chocolate Lava Melt",
+          "description": "Decadent chocolate cake with a warm liquid chocolate core, dusted with powdered sugar and fresh mint.",
+          "price": 199,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Lemon Curd Tartlet",
+          "description": "Crusty pastry shell filled with zesty lemon curd and topped with candied citrus peel.",
+          "price": 169,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1586985289688-ca9cf4993cc0?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Beverages": [
+        {
+          "name": "Vanilla Bean Cold Brew",
+          "description": "Slow-steeped organic cold brew coffee infused with pure Madagascar vanilla extract, served over ice.",
+          "price": 159,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Strawberry Hibiscus Iced Tea",
+          "description": "Chilled wild hibiscus floral tea blended with sweet strawberry crush.",
+          "price": 139,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=400&q=80"
+        }
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "name": "Royal South Indian",
+    "rating": 4.4,
+    "cuisine": ["South Indian"],
+    "deliveryTime": 22,
+    "priceForTwo": 350,
+    "location": "Rajouri Garden, New Delhi",
+    "address": "J-12, Main Market, Rajouri Garden, New Delhi - 110027",
+    "timings": "08:00 AM - 10:00 PM",
+    "image": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=800&q=80",
+    "isVegOnly": true,
+    "isOpenNow": true,
+    "menu": {
+      "Starters": [
+        {
+          "name": "Ghee Gunpowder Mini Idlis",
+          "description": "12 bite-sized steamed rice cakes tossed in pure desi ghee and spice gunpowder (podi) blend, served with coconut chutney.",
+          "price": 169,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Crispy Medu Vada Duo",
+          "description": "Two fried savory lentil donuts mixed with chopped ginger, black pepper, and fresh curry leaves.",
+          "price": 139,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Crispy Paneer 65",
+          "description": "Cubes of fresh cottage cheese tossed in a spicy, garlic-tempered curry leaf red sauce.",
+          "price": 189,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Main Course": [
+        {
+          "name": "Mysore Special Masala Dosa",
+          "description": "Large crisp rice crepe layered with a fiery garlic red chili chutney and stuffed with spiced potato mash, served with sambar and fresh chutneys.",
+          "price": 219,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Rava Onion Chili Dosa",
+          "description": "Crisp semolina crepe mixed with chopped green chilies, coriander, and red onions.",
+          "price": 229,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Malabar Parotta with Veg Kurma",
+          "description": "Two layered, flaky, soft flatbreads served with mixed vegetable coconut milk gravy.",
+          "price": 249,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Desserts": [
+        {
+          "name": "Traditional Rava Kesari",
+          "description": "Roasted semolina pudding cooked in pure cow ghee, sugar, saffron strands, and garnished with roasted cashews and raisins.",
+          "price": 119,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Dry Fruit Payasam",
+          "description": "Sweet milk pudding slow-cooked with vermicelli, sago, cardamom, cashew nuts, and almond silvers.",
+          "price": 139,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Beverages": [
+        {
+          "name": "Madras Filter Coffee",
+          "description": "Traditional strong coffee brewed with chicory and hot frothed milk, served in a classic brass tumbler.",
+          "price": 89,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Sweet Mango Buttermilk",
+          "description": "Spiced cool yogurt buttermilk infused with sweet Alphanso mango pulp.",
+          "price": 99,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=400&q=80"
+        }
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "name": "The Spice Route",
+    "rating": 4.8,
+    "cuisine": ["North Indian", "Mughlai"],
+    "deliveryTime": 40,
+    "priceForTwo": 800,
+    "location": "Defence Colony, New Delhi",
+    "address": "Shop 45, Defence Colony Market, New Delhi - 110024",
+    "timings": "12:30 PM - 11:30 PM",
+    "image": "https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?auto=format&fit=crop&w=800&q=80",
+    "isVegOnly": false,
+    "isOpenNow": true,
+    "menu": {
+      "Starters": [
+        {
+          "name": "Tandoori Malai Chaap",
+          "description": "Soya chunks marinated in cashew paste, fresh cream, cheese, and select tandoori spices, grilled in a charcoal clay oven.",
+          "price": 289,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Bhatti Murgh Tikka",
+          "description": "Boneless chicken thighs marinated in yogurt, mustard oil, and ground hot spices, roasted on live charcoal.",
+          "price": 369,
+          "isVeg": false,
+          "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Tandoori Stuffed Mushroom caps",
+          "description": "Fresh large mushrooms stuffed with spiced paneer mash, herbs, and slow-charred in tandoor.",
+          "price": 299,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Main Course": [
+        {
+          "name": "Murgh Makhani (Butter Chicken)",
+          "description": "Tandoori grilled chicken chunks cooked in a rich, velvety, aromatic tomato gravy finished with butter and dried fenugreek leaves.",
+          "price": 469,
+          "isVeg": false,
+          "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Slow-Cooked Mutton Rogan Josh",
+          "description": "Tender pieces of baby lamb slow-braised in a thin onion and yogurt-based red curry flavored with Kashmiri dry red chilies and fennel.",
+          "price": 589,
+          "isVeg": false,
+          "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Paneer Lababdar",
+          "description": "Cubes of cottage cheese cooked in a rich onion-tomato sauce with grated cheese, chopped capsicum, and fresh coriander.",
+          "price": 369,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1601050690597-df056fb4ce78?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Dal Makhani (Signature Cook)",
+          "description": "Black lentils slow-simmered for 24 hours on tandoor with fresh cream, butter, and home spices.",
+          "price": 319,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Desserts": [
+        {
+          "name": "Royal Shahi Tukda",
+          "description": "Deep-fried bread triangles soaked in cardamon syrup, topped with thick condensed milk rabri, pistachios, and edible silver foil.",
+          "price": 169,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Zafrani Kesari Kulfi",
+          "description": "Traditional rich Indian ice cream flavored with saffron, pistachios, almonds, and rose essence.",
+          "price": 149,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Beverages": [
+        {
+          "name": "Masala Shikanji",
+          "description": "Refreshing traditional Indian lemonade flavored with fresh lime juice, roasted cumin seeds, mint leaves, and black rock salt.",
+          "price": 99,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Spiced Mint Butter Milk",
+          "description": "Chilled watered yogurt tempered with roasted cumin, rock salt, coriander, and mint.",
+          "price": 89,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=400&q=80"
+        }
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "name": "Late Night Munchies",
+    "rating": 3.9,
+    "cuisine": ["Burgers", "Fast Food"],
+    "deliveryTime": 15,
+    "priceForTwo": 300,
+    "location": "Karol Bagh, New Delhi",
+    "address": "15A/22, WEA, Karol Bagh, New Delhi - 110005",
+    "timings": "11:00 PM - 04:00 AM",
+    "image": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=80",
+    "isVegOnly": false,
+    "isOpenNow": false,
+    "menu": {
+      "Starters": [
+        {
+          "name": "Cheesy Pizza Rolls",
+          "description": "Deep-fried flour wrappers stuffed with pizza sauce, mozzarella cheese, and chopped pepperoni.",
+          "price": 189,
+          "isVeg": false,
+          "image": "https://images.unsplash.com/photo-1544982503-9f984c14501a?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Peri Peri Dust Potato Wedges",
+          "description": "Skins-on thick potato wedges fried crisp and dusted with hot African peri-peri spices.",
+          "price": 139,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Main Course": [
+        {
+          "name": "Spicy Peri Peri Crispy Chicken Burger",
+          "description": "Deep-fried breaded chicken breast fillet coated in red-hot African peri-peri dust, topped with sliced onions and garlic mayonnaise.",
+          "price": 219,
+          "isVeg": false,
+          "image": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+          "name": "Double Cheese Margherita Calzone",
+          "description": "Folded pizza pocket stuffed with tomato marinara sauce, double mozzarella, and Italian herbs.",
+          "price": 249,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Crispy Chicken wrap",
+          "description": "Soft tortilla rolled with deep-fried chicken tenders, lettuce, diced onions, cheese, and spicy mayo.",
+          "price": 199,
+          "isVeg": false,
+          "image": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=80"
+        }
+      ],
+      "Desserts": [
+        {
+          "name": "Warm Waffle Bites with Nutella",
+          "description": "Mini crisp waffle cubes drizzled with warm Nutella cocoa spread and chocolate chips.",
+          "price": 149,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1562376502-6f769499c886?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Choco Fudge Cup",
+          "description": "Two scoops of vanilla ice cream drowned in hot chocolate syrup, topped with walnuts.",
+          "price": 139,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1579954115545-a95591f28bfc?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Beverages": [
+        {
+          "name": "Iced Vanilla Frappe",
+          "description": "Chilled blended dark coffee milk drink with sweet vanilla syrup and whipped cream.",
+          "price": 139,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Chilled Carbonated Cola",
+          "description": "Served cold in a glass bottle with fresh lime.",
+          "price": 69,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=400&q=80"
+        }
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "name": "Sushi World",
+    "rating": 4.6,
+    "cuisine": ["Asian", "Japanese"],
+    "deliveryTime": 28,
+    "priceForTwo": 900,
+    "location": "Connaught Place, New Delhi",
+    "address": "F-22, Inner Circle, Connaught Place, New Delhi - 110001",
+    "timings": "12:00 PM - 11:00 PM",
+    "image": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=800&q=80",
+    "isVegOnly": false,
+    "isOpenNow": true,
+    "menu": {
+      "Starters": [
+        {
+          "name": "Garlic Salted Edamame",
+          "description": "Steamed fresh whole green soybean pods tossed with garlic butter and smoked sea salt crystals.",
+          "price": 229,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Ebi Tempura (3 Pcs)",
+          "description": "Crispy, golden-fried prawns coated in a light tempura batter, served with sweet tentsuyu dipping sauce.",
+          "price": 389,
+          "isVeg": false,
+          "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Vegetarian Gyoza (4 Pcs)",
+          "description": "Pan-fried Japanese dumplings stuffed with finely minced vegetables and water chestnuts.",
+          "price": 249,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Main Course": [
+        {
+          "name": "Classic California Maki Roll",
+          "description": "8 pieces of sushi roll filled with real crab meat sticks, sliced cucumber, and avocado, rolled in sesame seeds and orange tobiko.",
+          "price": 499,
+          "isVeg": false,
+          "image": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+          "name": "Salmon Nigiri Duo",
+          "description": "Fresh premium Norwegian salmon sliced thinly and placed over seasoned vinegar sushi rice.",
+          "price": 449,
+          "isVeg": false,
+          "image": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+          "name": "Crunchy Avocado Maki Roll",
+          "description": "8 pieces of vegetarian sushi roll stuffed with Hass avocado, asparagus, cream cheese, topped with crispy tempura flakes.",
+          "price": 429,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+          "name": "Spicy Tuna Uramaki",
+          "description": "8 pieces of inside-out roll with minced yellowfin tuna, spicy chili paste, topped with fresh chives.",
+          "price": 529,
+          "isVeg": false,
+          "image": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=800&q=80"
+        }
+      ],
+      "Desserts": [
+        {
+          "name": "Matcha Mochi Duo",
+          "description": "Two round sticky rice cakes filled with chilled organic green tea matcha cream.",
+          "price": 229,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Yuzu Citrus Sorbet",
+          "description": "Tangy, refreshing dairy-free frozen sorbet made with fresh Japanese yuzu juice.",
+          "price": 189,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Beverages": [
+        {
+          "name": "Iced Jasmine Oolong Infusion",
+          "description": "Unsweetened cold-brewed loose oolong tea leaves infused with sweet fragrant jasmine flowers.",
+          "price": 129,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Ramune Soda (Classic Blue)",
+          "description": "Chilled traditional carbonated Japanese drink in a classic glass marble-neck bottle.",
+          "price": 149,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=400&q=80"
+        }
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "name": "Biryani Darbar",
+    "rating": 4.7,
+    "cuisine": ["Biryani", "North Indian"],
+    "deliveryTime": 32,
+    "priceForTwo": 550,
+    "location": "Saket, New Delhi",
+    "address": "Shop 18, Select Citywalk Mall, Saket, New Delhi - 110017",
+    "timings": "11:30 AM - 11:00 PM",
+    "image": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=800&q=80",
+    "isVegOnly": false,
+    "isOpenNow": true,
+    "menu": {
+      "Starters": [
+        {
+          "name": "Galouti Kebab with Ulta Tawa Paratha",
+          "description": "Two melt-in-mouth minced lamb kebabs spiced with raw papaya and cardamom, served with a baby saffron paratha.",
+          "price": 329,
+          "isVeg": false,
+          "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Tandoori Chicken Tikka (4 Pcs)",
+          "description": "Charcoal grilled chicken pieces marinated in curd, hot spice mixture, and lemon juices.",
+          "price": 289,
+          "isVeg": false,
+          "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Main Course": [
+        {
+          "name": "Aromatic Kolkata Chicken Biryani",
+          "description": "Fragrant Basmati rice slow-cooked in a sealed copper pot (Dum style) with succulent chicken, boiled egg, soft spiced potato, and saffron milk.",
+          "price": 389,
+          "isVeg": false,
+          "image": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Jackfruit (Kathal) Dum Biryani",
+          "description": "Aromatic long-grain rice layered with spiced raw jackfruit chunks, fried brown onions, mint, and fresh curd.",
+          "price": 329,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Royal Nizam Mutton Biryani",
+          "description": "Rich Hyderabadi biryani slow-cooked with layers of aromatic long grain basmati rice and tender baby lamb cuts.",
+          "price": 489,
+          "isVeg": false,
+          "image": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=800&q=80"
+        }
+      ],
+      "Desserts": [
+        {
+          "name": "Claypot Zafrani Phirni",
+          "description": "Traditional sweet creamy ground rice pudding cooked with condensed milk, saffron strands, cardamoms, served chilled in a clay pot.",
+          "price": 129,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Garam Moong Dal Halwa",
+          "description": "Split yellow lentils slow-cooked in ghee, milk, cardamoms, and topped with chopped almonds.",
+          "price": 159,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Beverages": [
+        {
+          "name": "Chilled Rose Lassi",
+          "description": "Creamy sweet yogurt drink blended with aromatic organic rose syrup and pistachios.",
+          "price": 119,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Sweet Saffron Badam Milk",
+          "description": "Chilled almond milk simmered with saffron strands, cardamom, and sliced almonds.",
+          "price": 129,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=400&q=80"
+        }
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "name": "Street Treats",
+    "rating": 4.3,
+    "cuisine": ["Street Food", "Vegetarian"],
+    "deliveryTime": 18,
+    "priceForTwo": 250,
+    "location": "Vasant Kunj, New Delhi",
+    "address": "C-9, Local Shopping Centre, Vasant Kunj, New Delhi - 110070",
+    "timings": "11:00 AM - 10:00 PM",
+    "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=800&q=80",
+    "isVegOnly": true,
+    "isOpenNow": true,
+    "menu": {
+      "Starters": [
+        {
+          "name": "Deluxe Golgappa Platter",
+          "description": "6 pieces of crisp hollow wheat balls served with two types of chilled tangy herbal water (spicy mint & sweet tamarind) and potato-chickpea mash.",
+          "price": 119,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Crispy Kurkuri Aloo Tikki Chaat",
+          "description": "Pan-fried crisp potato patties topped with sweet spiced yogurt, mint-coriander chutneys, and tamarind syrup.",
+          "price": 139,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Main Course": [
+        {
+          "name": "Classic Chole Bhature",
+          "description": "Two puffed, golden-fried leavened flatbreads served with spicy chickpea curry (Chole), tangy pickles, and sliced onions.",
+          "price": 199,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Dahi Bhalla Papdi Chaat",
+          "description": "Soft lentil dumplings and crisp flour crackers topped with sweet yogurt, mint chutney, tamarind sauce, and pomegranate seeds.",
+          "price": 179,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Pav Bhaji (Siddharth Special)",
+          "description": "Mashed mixed vegetables slow-cooked in rich spices and butter, served with two soft toasted butter buns.",
+          "price": 189,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Desserts": [
+        {
+          "name": "Hot Rabri Jalebi Duo",
+          "description": "Crisp spiral-fried flour batters soaked in sugar syrup, served warm with chilled creamy cardamon-infused rabri.",
+          "price": 149,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Moist Gulab Jamun (2 Pcs)",
+          "description": "Fried milk-solid dumplings dipped in sweet warm rose and cardamom syrup.",
+          "price": 99,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Beverages": [
+        {
+          "name": "Kulhad Masala Chai",
+          "description": "Strong Indian tea brewed with fresh milk, crushed ginger, cardamom, and black pepper, served in a traditional clay cup.",
+          "price": 69,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Chilled Sweet Lassi",
+          "description": "Sweet frothed curd drink flavored with cardamoms, served in a traditional tall glass.",
+          "price": 99,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=400&q=80"
+        }
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "name": "Cafe Baker Street",
+    "rating": 4.5,
+    "cuisine": ["Bakery", "Drinks"],
+    "deliveryTime": 18,
+    "priceForTwo": 400,
+    "location": "Defence Colony, New Delhi",
+    "address": "Shop 3, Main Market, Defence Colony, New Delhi - 110024",
+    "timings": "09:00 AM - 10:30 PM",
+    "image": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=80",
+    "isVegOnly": true,
+    "isOpenNow": true,
+    "menu": {
+      "Starters": [
+        {
+          "name": "Flaky Cheese Croissant",
+          "description": "Butter-layered puff pastry baked fresh till golden brown, stuffed with molten Emmental cheese.",
+          "price": 169,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "French Butter Palmiers",
+          "description": "Crisp heart-shaped puff pastry cookies baked with caramelized granulated sugar.",
+          "price": 139,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Main Course": [
+        {
+          "name": "Caprese Sourdough Panini",
+          "description": "Grilled house-baked sourdough bread stuffed with tomatoes, fresh mozzarella sheets, basil pesto, and baby arugula.",
+          "price": 289,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Smashed Avocado sourdough sandwich",
+          "description": "Fresh sliced avocados, cherry tomatoes, baby arugula, feta crumbles, and lemon oil on toasted sourdough.",
+          "price": 299,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Desserts": [
+        {
+          "name": "Lemon Meringue Tartlet",
+          "description": "Crispy sweet crust filled with zesty eggless lemon curd and finished with toasted Italian meringue fluff.",
+          "price": 199,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Belgian Triple Chocolate Muffin",
+          "description": "Soft cake muffin baked with Belgian dark, milk, and white chocolate chunks.",
+          "price": 149,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1586985289688-ca9cf4993cc0?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Beverages": [
+        {
+          "name": "Iced Sea-Salt Latte",
+          "description": "Double-shot espresso, chilled milk, and sweet cream syrup finished with a pinch of pink Himalayan sea salt.",
+          "price": 189,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=400&q=80"
+        },
+        {
+          "name": "Hot Cappuccino (Classic)",
+          "description": "Balanced double espresso shot, steamed milk, and heavy foam layer, dusted with cocoa.",
+          "price": 159,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=400&q=80"
+        }
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "name": "Pizza Roma",
+    "rating": 4.6,
+    "cuisine": ["Pizza", "Italian"],
+    "deliveryTime": 30,
+    "priceForTwo": 600,
+    "location": "Saket, New Delhi",
+    "address": "Second Floor, Select Citywalk Mall, Saket, New Delhi - 110017",
+    "timings": "11:00 AM - 11:00 PM",
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80",
+    "isVegOnly": false,
+    "isOpenNow": true,
+    "outlets": [
+      { "id": 1, "location": "Connaught Place" },
+      { "id": 14, "location": "Saket" }
+    ],
+    "menu": {
+      "Starters": [
+        {
+          "name": "Truffle Garlic Breadsticks",
+          "description": "Artisanal dough brushed with house-infused white truffle oil, roasted garlic, and fresh rosemary.",
+          "price": 189,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1544982503-9f984c14501a?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Main Course": [
+        {
+          "name": "Classic Margherita Pizza",
+          "description": "Stone-baked Neapolitan pizza featuring San Marzano tomato sauce, fresh buffalo mozzarella, and sweet basil leaves.",
+          "price": 349,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Desserts": [
+        {
+          "name": "Traditional Espresso Tiramisu",
+          "description": "House-baked ladyfingers soaked in dark roast espresso and dark rum, layered with whipped sweet mascarpone.",
+          "price": 249,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Beverages": [
+        {
+          "name": "Sicilian Blood Orange Soda",
+          "description": "Sparkling mineral water blended with organic blood orange juice extract.",
+          "price": 119,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=400&q=80"
+        }
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "name": "Burger Craft",
+    "rating": 4.3,
+    "cuisine": ["Burgers", "Fast Food"],
+    "deliveryTime": 25,
+    "priceForTwo": 450,
+    "location": "Rajouri Garden, New Delhi",
+    "address": "P-16, Rajouri Garden Main Market, New Delhi - 110027",
+    "timings": "10:00 AM - 10:30 PM",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80",
+    "isVegOnly": false,
+    "isOpenNow": true,
+    "outlets": [
+      { "id": 2, "location": "Khan Market" },
+      { "id": 15, "location": "Rajouri Garden" }
+    ],
+    "menu": {
+      "Starters": [
+        {
+          "name": "Cheddar & Jalapeno Loaded Fries",
+          "description": "Thick-cut skin-on fries topped with hot liquid cheddar cheese, pickled jalapenos, and spring onions.",
+          "price": 199,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Main Course": [
+        {
+          "name": "The Double Smash Burger",
+          "description": "Two smashed Angus beef patties, double American cheese, caramelized onions, dill pickles, and house craft sauce on a toasted brioche bun.",
+          "price": 349,
+          "isVeg": false,
+          "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Desserts": [
+        {
+          "name": "Skillet Cookie with Fudge",
+          "description": "Soft-baked chocolate chip cookie served warm in a mini skillet, topped with vanilla bean ice cream and hot fudge.",
+          "price": 219,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=400&q=80"
+        }
+      ],
+      "Beverages": [
+        {
+          "name": "Salted Caramel Pretzel Shake",
+          "description": "Creamy vanilla ice cream blended with home-cooked salted caramel sauce and crushed pretzels.",
+          "price": 149,
+          "isVeg": true,
+          "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=400&q=80"
+        }
+      ]
+    }
+  }
+]
