@@ -55,6 +55,7 @@ All active search queries, cuisine categories, price tags, and quick-filter stat
 - **Light & Dark Mode**: Persistent and system-harmonious theme toggle.
 - **Skeleton Loaders**: Provides elegant, matching CSS pulse skeletons to indicate background fetching instead of raw text loaders.
 - **Error Boundaries**: Catches react-based runtime exceptions gracefully to ensure a robust user experience.
+- **User Reviews**: Seperate user based reviews with pictures added for both restaurants and particular dishes in a restaurant.
 
 ### 5. Accessibility (A11y)
 - **Semantic HTML**: Standard layouts (`nav`, `main`, `footer`, `section`, `article`, `header`).
